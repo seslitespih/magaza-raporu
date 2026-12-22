@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:45:07.222Z",
+ "updatedAt": "2026-12-22T11:28:40.918Z",
  "baselineDate": "2026-07-13",
  "totalNew": 3235,
  "newUninst": 1418,
@@ -2002,6 +2002,16 @@
   },
   {
    "date": "2026-12-21",
+   "totalNew": 3235,
+   "perApp": {
+    "vocal": 2357,
+    "snout": 8,
+    "mr": 826,
+    "mz": 44
+   }
+  },
+  {
+   "date": "2026-12-22",
    "totalNew": 3235,
    "perApp": {
     "vocal": 2357,
